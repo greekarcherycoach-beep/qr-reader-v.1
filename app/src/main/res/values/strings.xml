@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QR Reader</string>
+    <string name="hint_scan">Στόχευσε έναν κωδικό QR</string>
+    <string name="permission_needed">Απαιτείται άδεια κάμερας — πάτησε εδώ για τις ρυθμίσεις</string>
+    <string name="camera_error">Αδυναμία εκκίνησης κάμερας</string>
+    <string name="result">ΑΠΟΤΕΛΕΣΜΑ</string>
+    <string name="copy">Αντιγραφή</string>
+    <string name="open">Άνοιγμα</string>
+    <string name="share">Κοινοποίηση</string>
+    <string name="scan_again">Σάρωση ξανά</string>
+    <string name="copied">Αντιγράφηκε</string>
+    <string name="cannot_open">Δεν βρέθηκε εφαρμογή για άνοιγμα</string>
+    <string name="torch">Φακός</string>
+</resources>
